@@ -22,7 +22,7 @@ use rmrevin\yii\fontawesome\FAR;
 use rmrevin\yii\fontawesome\FAS;
 use common\components\keyStorage\FormModel;
 use common\components\keyStorage\FormWidget;
-use backend\modules\timetrack\models\TimeOff;
+//use backend\modules\timetrack\models\TimeOff;
 
 $bundle = BackendAsset::register($this);
 Yii::info(Yii::$app->components["i18n"]["translations"]['*']['class'], 'test');
@@ -336,13 +336,13 @@ $logEntries[] = [
                                     'active' => Yii::$app->controller->id === 'service',
                                     'visible' => Yii::$app->user->can('general_permission'),
                                 ],
-                                [
+                              /*  [
                                     'label' => Yii::t('backend', 'Clinic Group/Clients'),
                                     'url' => ['/time-track/client/index'],
                                     'icon' => FAR::icon('circle', ['class' => ['nav-icon']]),
                                     'active' => Yii::$app->controller->id === 'client',
                                     'visible' => Yii::$app->user->can('manageClient'),
-                                ],
+                                ],  */
                                 [
                                     'label' => Yii::t('backend', 'Sites/Locations'),
                                     'url' => ['/general-options/location/index'],
@@ -350,20 +350,20 @@ $logEntries[] = [
                                     'active' => Yii::$app->controller->id === 'location',
                                     'visible' => Yii::$app->user->can('manageLocation'),
                                 ],
-                                [
+                            /*    [
                                     'label' => Yii::t('backend', 'Providers'),
                                     'url' => ['/time-track/provider/index'],
                                     'icon' => FAR::icon('circle', ['class' => ['nav-icon']]),
                                     'active' => Yii::$app->controller->id === 'provider',
                                     'visible' => Yii::$app->user->can('manageProvider'),
-                                ],
-                                [
+                                ],  */
+                              /*  [
                                     'label' => Yii::t('backend', 'Client Evaluation'),
                                     'url' => ['/time-track/client-evaluation/index'],
                                     'icon' => FAR::icon('circle', ['class' => ['nav-icon']]),
                                     'active' => Yii::$app->controller->id === 'provider',
                                     'visible' => Yii::$app->user->can('manage-client-evaluation'),
-                                ],
+                                ],*/
                                 
                             ]
                         ],
@@ -409,7 +409,7 @@ $logEntries[] = [
                                     'active' => Yii::$app->controller->id === 'service-feedback',
                                     'visible' => Yii::$app->user->can('view-feedback'),
                                 ],
-                                [
+                               /* [
                                     'label' => Yii::t('backend', 'Time Offs'),
                                     'url' => ['/time-track/time-off/index'],
                                     'icon' => FAR::icon('circle', ['class' => ['nav-icon']]),
@@ -417,14 +417,14 @@ $logEntries[] = [
                                     'badge' => TimeOff::find()->active()->notapproved()->count() > 0 ?  TimeOff::find()->active()->notapproved()->count():'',
                                     'badgeBgClass' => 'badge-warning',
                                     'visible' => Yii::$app->user->can('manage-timeoff'),
-                                ],
+                                ],  
                                 [
                                     'label' => Yii::t('backend', 'Holidays'),
                                     'url' => ['/time-track/holiday/index'],
                                     'icon' => FAR::icon('circle', ['class' => ['nav-icon']]),
                                     'active' => Yii::$app->controller->id === 'holiday',
                                     'visible' => Yii::$app->user->can('view-holidays'),
-                                ],
+                                ],*/
                                 [
                                     'label' => Yii::t('backend', 'Expenses'),
                                     'url' => ['/expense-log/expense/index'],
@@ -432,13 +432,13 @@ $logEntries[] = [
                                     'active' => Yii::$app->controller->id === 'expense',
                                     // 'visible' => Yii::$app->user->can('viewInvoice'),
                                 ],
-                                [
+                              /*  [
                                     'label' => Yii::t('backend', 'Client Evaluation'),
                                     'url' => ['/time-track/client-evaluation/index'],
                                     'icon' => FAR::icon('circle', ['class' => ['nav-icon']]),
                                     'active' => Yii::$app->controller->id === 'provider',
                                     'visible' => Yii::$app->user->can('manage-client-evaluation'),
-                                ],
+                                ],*/
                                 
                             ]
                         ], 

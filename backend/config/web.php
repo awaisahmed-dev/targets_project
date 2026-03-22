@@ -39,9 +39,12 @@ $config = [
         'general-options' => [
             'class' => backend\modules\general_options\Module::class,
         ],
-        'time-track' => [
-            'class' => backend\modules\timetrack\Module::class,
-        ],
+        //'time-track' => [
+        //    'class' => backend\modules\timetrack\Module::class,
+        //],
+	'targets' => [
+        'class' => 'backend\modules\targets\Module',
+   	 ],
         'content' => [
             'class' => backend\modules\content\Module::class,
         ],
@@ -150,9 +153,9 @@ $config = [
 //            ],
 //        ],
 //    ],
-      'as ghost-access'=> [
+     /* 'as ghost-access'=> [
             'class' => 'webvimark\modules\UserManagement\components\GhostAccessControl',
-            ],                            
+            ],        */                    
 ];
 
 if (YII_ENV_DEV) {
